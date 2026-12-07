@@ -1,22 +1,24 @@
 1:"$Sreact.fragment"
-2:"/zest-citrus-water/_next/static/chunks/3kd0gwfm-w7nu.js"
-3:I[39756,["$2"],"default"]
-4:I[37457,["$2"],"default"]
-6:"/zest-citrus-water/_next/static/chunks/2q7cu0-1qch7z.js"
-7:"/zest-citrus-water/_next/static/chunks/10j62wj0s32_9.js"
-8:I[81692,["$2","$6","$7"],"default"]
-9:I[97367,["$2"],"OutletBoundary"]
-a:"$Sreact.suspense"
-c:"ViewportBoundary"
-d:I[97367,["$2"],"$c"]
-f:"MetadataBoundary"
-10:I[97367,["$2"],"$f"]
-12:I[68027,["$2"],"default",1]
-:HL["/zest-citrus-water/_next/static/chunks/06p6ff_nupsk9.css","style"]
+2:"/zest-citrus-water/_next/static/chunks/1ips08h7-pbcc.js"
+3:I[75961,["$2"],"SiteHeader"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[75961,["$2"],"SiteFooter"]
+8:"/zest-citrus-water/_next/static/chunks/276apkyof6hqc.js"
+9:"/zest-citrus-water/_next/static/chunks/2gpje7fix_s01.js"
+a:I[81692,["$2","$8","$9"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+14:I[68027,["$2"],"default",1]
+:HL["/zest-citrus-water/_next/static/chunks/1mfj59e15yf7g.css","style"]
 :HC["/",""]
-5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L8",null,{}],[["$","script","script-0",{"src":"/zest-citrus-water/_next/static/chunks/2q7cu0-1qch7z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/zest-citrus-water/_next/static/chunks/10j62wj0s32_9.js","async":true,"nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/zest-citrus-water/_next/static/chunks/06p6ff_nupsk9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/zest-citrus-water/_next/static/chunks/3kd0gwfm-w7nu.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$12",[["$","link","0",{"rel":"stylesheet","href":"/zest-citrus-water/_next/static/chunks/06p6ff_nupsk9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"g5Y6nm7Fg0p5doMN2uVrZ"}
-e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-13:I[27201,["$2"],"IconMark"]
-b:null
-11:[["$","title","0",{"children":"ZEST™ Citrus Water | Stay Zesty"}],["$","meta","1",{"name":"description","content":"Crisp water. Loud citrus. Meet Electric Lime, Orange Rush, and Blue Razz in the ZEST citrus water lineup."}],["$","link","2",{"rel":"icon","href":"/zest-citrus-water/zest-icon.png"}],["$","$L13","3",{}]]
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{}],[["$","script","script-0",{"src":"/zest-citrus-water/_next/static/chunks/276apkyof6hqc.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/zest-citrus-water/_next/static/chunks/2gpje7fix_s01.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/zest-citrus-water/_next/static/chunks/1mfj59e15yf7g.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/zest-citrus-water/_next/static/chunks/1ips08h7-pbcc.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main-content","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/zest-citrus-water/_next/static/chunks/1mfj59e15yf7g.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"lG_JxC5qRfrhcQ4r8lifb"}
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+15:I[27201,["$2"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"ZEST™ Citrus Water | Stay Zesty"}],["$","meta","1",{"name":"description","content":"Crisp water. Loud citrus. Meet Electric Lime, Orange Rush, and Blue Razz in the ZEST citrus water lineup."}],["$","link","2",{"rel":"icon","href":"/zest-citrus-water/zest-icon.png"}],["$","$L15","3",{}]]
