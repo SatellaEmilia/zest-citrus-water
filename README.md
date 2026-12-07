@@ -1,6 +1,6 @@
 # ZEST Citrus Water
 
-ZEST is a Y2K-inspired showcase for a fictional citrus water brand. The three flavor buttons update the product photo, tasting notes, and accent color.
+ZEST is a five-page Y2K-inspired showcase for a fictional citrus water brand. The homepage flavor picker updates the product photo, tasting notes, and accent color. The lineup links to individual pages for Electric Lime, Orange Rush, and Blue Razz.
 
 [View the live site](https://satellaemilia.github.io/zest-citrus-water/)
 
