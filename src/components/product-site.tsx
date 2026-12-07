@@ -6,9 +6,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowDownRight, ArrowRight, Asterisk, CirclePlus, Zap } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
-import Link from 'next/link';
 import { type CSSProperties, useEffect, useRef, useState } from 'react';
-import { flavorHref, flavors, heroImage, lineupImage } from '@/lib/catalog';
+import { flavorHref, flavors, heroImage, lineupImage, siteHref } from '@/lib/catalog';
 
 const PhotoGlints = dynamic(() => import('./photo-glints'), { ssr: false });
 
@@ -125,9 +124,9 @@ export default function ProductSite() {
                 </button>
               ))}
             </div>
-            <Link className="flavor-page-link micro" href={flavorHref(flavor.slug)} aria-label={`View ${flavor.name}`}>
+            <a className="flavor-page-link micro" href={flavorHref(flavor.slug)} aria-label={`View ${flavor.name}`}>
               View flavor <ArrowRight size={16} aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>
@@ -140,7 +139,7 @@ export default function ProductSite() {
           <div className="lineup-copy relative flex flex-col items-start justify-center">
             <h2 className="display lineup-title" id="lineup-title">Three ways<br />to <em>chill.</em></h2>
             <p>Lime, orange, and blue raspberry. Find your favorite, then put it on ice.</p>
-            <Link className="button button--lime" href="/flavors/">See the lineup <ArrowRight size={18} aria-hidden="true" /></Link>
+            <a className="button button--lime" href={siteHref('/flavors/')}>See the lineup <ArrowRight size={18} aria-hidden="true" /></a>
           </div>
         </div>
       </section>

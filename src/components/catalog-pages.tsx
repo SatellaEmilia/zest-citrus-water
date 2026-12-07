@@ -1,8 +1,7 @@
 import { ArrowDownRight, ArrowLeft, ArrowUpRight } from 'lucide-react';
 import Image from 'next/image';
-import Link from 'next/link';
 import type { CSSProperties } from 'react';
-import { flavorHref, flavors, lineupImage, type Flavor } from '@/lib/catalog';
+import { flavorHref, flavors, lineupImage, siteHref, type Flavor } from '@/lib/catalog';
 import './catalog-pages.css';
 
 function flavorColors(flavor: Flavor): CSSProperties {
@@ -17,7 +16,7 @@ function FlavorCard({ flavor, sizes }: { flavor: Flavor; sizes: string }) {
 
   return (
     <li className="catalog-card" style={flavorColors(flavor)}>
-      <Link className="catalog-card-link" href={flavorHref(flavor.slug)} aria-labelledby={titleId}>
+      <a className="catalog-card-link" href={flavorHref(flavor.slug)} aria-labelledby={titleId}>
         <div className="catalog-card-photo">
           <Image src={flavor.image} alt="" fill sizes={sizes} />
         </div>
@@ -28,7 +27,7 @@ function FlavorCard({ flavor, sizes }: { flavor: Flavor; sizes: string }) {
             Flavor details <ArrowUpRight size={19} strokeWidth={2} aria-hidden="true" />
           </span>
         </div>
-      </Link>
+      </a>
     </li>
   );
 }
@@ -82,9 +81,9 @@ export function FlavorPage({ flavor }: { flavor: Flavor }) {
     <>
       <section className="catalog-hero catalog-hero--flavor" style={flavorColors(flavor)} aria-labelledby="flavor-page-title">
         <div className="site-wrap">
-          <Link className="micro catalog-back-link" href="/flavors/">
+          <a className="micro catalog-back-link" href={siteHref('/flavors/')}>
             <ArrowLeft size={18} strokeWidth={1.8} aria-hidden="true" /> All flavors
-          </Link>
+          </a>
           <div className="catalog-hero-grid">
             <div className="catalog-hero-copy">
               <p className="micro catalog-eyebrow">ZEST™ Citrus Water</p>

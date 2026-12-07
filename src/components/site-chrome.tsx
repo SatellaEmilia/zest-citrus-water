@@ -1,14 +1,14 @@
 'use client';
 
 import { ArrowDownRight, ArrowUp } from 'lucide-react';
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { siteHref } from '@/lib/catalog';
 
 function Wordmark({ footer = false }: { footer?: boolean }) {
   return (
-    <Link href="/" className={footer ? 'wordmark wordmark--footer' : 'wordmark'} aria-label="ZEST home">
+    <a href={siteHref('/')} className={footer ? 'wordmark wordmark--footer' : 'wordmark'} aria-label="ZEST home">
       <span>ZEST</span><sup aria-hidden="true">™</sup>
-    </Link>
+    </a>
   );
 }
 
@@ -21,15 +21,15 @@ export function SiteHeader() {
       <div className="site-wrap header-inner flex items-center justify-between">
         <Wordmark />
         <nav className="header-nav hidden items-center md:flex" aria-label="Main navigation">
-          <Link href="/" aria-current={pathname === '/' ? 'page' : undefined}>Home</Link>
-          <Link href="/flavors/" aria-current={onLineup ? 'page' : undefined}>The lineup</Link>
+          <a href={siteHref('/')} aria-current={pathname === '/' ? 'page' : undefined}>Home</a>
+          <a href={siteHref('/flavors/')} aria-current={onLineup ? 'page' : undefined}>The lineup</a>
         </nav>
-        <Link href="/#flavors" className="button button--header header-picker">
+        <a href={siteHref('/#flavors')} className="button button--header header-picker">
           Meet the bottle <ArrowDownRight size={16} aria-hidden="true" />
-        </Link>
-        <Link href="/flavors/" className="button button--header header-lineup" aria-current={onLineup ? 'page' : undefined}>
+        </a>
+        <a href={siteHref('/flavors/')} className="button button--header header-lineup" aria-current={onLineup ? 'page' : undefined}>
           The lineup <ArrowDownRight size={16} aria-hidden="true" />
-        </Link>
+        </a>
       </div>
     </header>
   );

@@ -1,4 +1,8 @@
-const imagesPath = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images`;
+export function siteHref(path: string) {
+  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}${path}`;
+}
+
+const imagesPath = siteHref('/images');
 
 export const heroImage = `${imagesPath}/zest-electric-lime.webp`;
 export const lineupImage = `${imagesPath}/zest-lineup.webp`;
@@ -44,5 +48,5 @@ export const flavors: readonly Flavor[] = [
 ];
 
 export function flavorHref(slug: string) {
-  return `/flavors/${slug}/`;
+  return siteHref(`/flavors/${slug}/`);
 }
